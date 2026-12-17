@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diwa-wsi"
+version = "0.1.0"
+description = "Patch retrieval and slide-level evaluation for few-shot whole-slide classification"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+readme = "README.md"
+
+[tool.setuptools]
+packages = ["diwa"]
